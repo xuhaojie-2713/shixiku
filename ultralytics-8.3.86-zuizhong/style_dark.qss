@@ -1,0 +1,93 @@
+/* ---------- 全局底色 ---------- */
+QWidget {
+    background: #1e1e1e;          /* 比纯黑柔和 */
+    color: #e0e0e0;
+    font: 10pt "Segoe UI";
+}
+
+/* ---------- 按钮 ---------- */
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                  stop:0 #3c3c3c, stop:1 #2a2a2a);
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 6px 12px;
+    min-width: 80px;              /* 防止太小点不到 */
+    min-height: 24px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                  stop:0 #505050, stop:1 #3c3c3c);
+    border-color: #00aaff;
+}
+QPushButton:pressed {
+    background: #202020;
+    border-color: #00ffcc;
+}
+
+/* ---------- 滑块 ---------- */
+QSlider::groove:horizontal {
+    height: 8px;
+    background: #2d2d2d;
+    border-radius: 4px;
+}
+QSlider::handle:horizontal {
+    background: #00aaff;
+    width: 18px;
+    height: 18px;
+    margin: -5px 0;
+    border-radius: 9px;
+}
+QSlider::handle:horizontal:hover {
+    background: #00c8ff;
+}
+
+/* ---------- 标签（检测框区域） ---------- */
+QLabel {
+    background: #2a2a2a;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 4px;
+    /* 必须给内容区域留边，否则鼠标事件被吞 */
+    margin: 2px;
+}
+
+/* ---------- 下拉框 ---------- */
+QComboBox {
+    background: #2d2d2d;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 4px 8px;
+    min-width: 120px;
+}
+QComboBox::drop-down {
+    width: 20px;
+    border-left: 1px solid #555;
+}
+QComboBox QAbstractItemView {
+    background: #2d2d2d;
+    selection-background-color: #00aaff;
+}
+
+/* ---------- 进度条 ---------- */
+QProgressBar {
+    background: #2d2d2d;
+    border: 1px solid #555;
+    border-radius: 6px;
+    text-align: center;
+    color: #00ffcc;
+}
+QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                  stop:0 #00aaff, stop:1 #00ffcc);
+    border-radius: 6px;
+}
+
+/* ---------- 网络日志 ---------- */
+QTextEdit {
+    background: #252525;
+    border: 1px solid #555;
+    border-radius: 6px;
+    selection-background-color: #00aaff;
+    padding: 4px;
+}

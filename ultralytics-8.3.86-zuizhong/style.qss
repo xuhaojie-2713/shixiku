@@ -1,0 +1,85 @@
+/* 整体背景 */
+QMainWindow {
+    background-color: #F5F6FA;
+    font-family: "Microsoft YaHei";
+    font-size: 14px;
+    color: #2F3640;
+}
+
+/* 标签 */
+QLabel#titleLabel {
+    font-size: 20px;
+    font-weight: bold;
+    color: #273C75;
+}
+
+/* 按钮 */
+QPushButton {
+    background-color: #3A6EA5;
+    color: white;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #5588CC;
+}
+QPushButton:pressed {
+    background-color: #2C5282;
+}
+
+/* 输入框 */
+QLineEdit {
+    border: 2px solid #DCDDE1;
+    border-radius: 6px;
+    padding: 4px;
+    background: white;
+}
+QLineEdit:focus {
+    border: 2px solid #00A8FF;
+    background: #F0F9FF;
+}
+
+/* 下拉框 */
+QComboBox {
+    border: 1px solid #3A6EA5;
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+QComboBox::drop-down {
+    border-left: 1px solid #3A6EA5;
+}
+QComboBox QAbstractItemView {
+    background: white;
+    selection-background-color: #3A6EA5;
+    selection-color: white;
+}
+
+/* 滑块 */
+QSlider::groove:horizontal {
+    border: 1px solid #999999;
+    height: 6px;
+    background: #E0E0E0;
+    border-radius: 3px;
+}
+QSlider::handle:horizontal {
+    background: #3A6EA5;
+    border: 1px solid #3A6EA5;
+    width: 14px;
+    margin: -4px 0;
+    border-radius: 7px;
+}
+QSlider::handle:horizontal:hover {
+    background: #5588CC;
+}
+
+/* 进度条 */
+QProgressBar {
+    border: 1px solid #A0A0A0;
+    border-radius: 5px;
+    text-align: center;
+}
+QProgressBar::chunk {
+    background-color: #3A6EA5;
+    width: 20px;
+}

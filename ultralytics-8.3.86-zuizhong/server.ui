@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>950</width>
+    <height>650</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>YOLO Server</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout_main">
+    <item>
+     <layout class="QVBoxLayout" name="verticalLayout_left">
+       <!-- 左侧控制区 -->
+       <item>
+        <widget class="QGroupBox" name="groupBox_network">
+         <property name="title"><string>网络控制</string></property>
+         <layout class="QVBoxLayout">
+           <item><widget class="QPushButton" name="pushButton_listen"><property name="text"><string>监听客户端</string></property></widget></item>
+           <item><widget class="QPushButton" name="pushButton_clear"><property name="text"><string>清空接收区</string></property></widget></item>
+         </layout>
+        </widget>
+       </item>
+       <!-- 数据控制 -->
+       <item>
+        <widget class="QGroupBox" name="groupBox_data">
+         <property name="title"><string>数据控制</string></property>
+         <layout class="QVBoxLayout">
+           <item><widget class="QLabel" name="label_pack"><property name="text"><string>导出格式:</string></property></widget></item>
+           <item><widget class="QComboBox" name="comboBox_pack"><item><property name="text"><string>JSON</string></property></item><item><property name="text"><string>XML</string></property></item><item><property name="text"><string>RAW</string></property></item></widget></item>
+           <item>
+            <layout class="QHBoxLayout">
+              <item><widget class="QSlider" name="horizontalSlider_conf"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="minimum">0</property><property name="maximum">100</property><property name="value">50</property></widget></item>
+              <item><widget class="QLabel" name="label_conf_value"><property name="text"><string>0.50</string></property></widget></item>
+            </layout>
+           </item>
+         </layout>
+        </widget>
+       </item>
+       <!-- 视频进度 -->
+       <item>
+        <widget class="QGroupBox" name="groupBox_video">
+         <property name="title"><string>视频进度</string></property>
+         <layout class="QVBoxLayout">
+           <item><widget class="QProgressBar" name="progressBar_video"><property name="value">0</property></widget></item>
+           <item><widget class="QSlider" name="horizontalSlider_video_progress"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+         </layout>
+        </widget>
+       </item>
+       <!-- 外观设置 -->
+       <item>
+        <widget class="QGroupBox" name="groupBox_theme">
+         <property name="title"><string>外观设置</string></property>
+         <layout class="QVBoxLayout">
+           <item><widget class="QPushButton" name="pushButton_theme"><property name="text"><string>切换主题</string></property></widget></item>
+         </layout>
+        </widget>
+       </item>
+       <item><spacer name="verticalSpacer_left"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint"><size><width>20</width><height>200</height></size></property></spacer></item>
+     </layout>
+    </item>
+    <item><widget class="QTextEdit" name="textEdit"><property name="placeholderText"><string>接收到的客户端数据将在此显示...</string></property></widget></item>
+   </layout>
+  </widget>
+
+  <!-- 菜单栏 -->
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+
+ <resources/>
+ <connections/>
+</ui>
